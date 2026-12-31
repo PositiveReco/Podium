@@ -1,5 +1,5 @@
 // Garde l'appli sur l'appareil pour qu'elle fonctionne sans internet.
-const CACHE = 'podium-7';
+const CACHE = 'podium-8';
 const FILES = ['./', 'style.css', 'app.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
