@@ -1,0 +1,17 @@
+{
+  "name": "Podium – tournoi entre amis",
+  "short_name": "Podium",
+  "description": "Épreuves, points, classement et historique de vos tournois entre amis.",
+  "lang": "fr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2F9E5B",
+  "theme_color": "#2F9E5B",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
